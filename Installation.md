@@ -25,7 +25,7 @@ plugins {
 ```gradle
 dependencies {
     ...
-    implementation 'cz.jeme:advancium:1.0.1'
+    implementation 'cz.jeme:advancium:1.1.0'
 }
 ```
 
