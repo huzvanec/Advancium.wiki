@@ -40,7 +40,7 @@ The advancement is placed after "Isn't It Iron Pick" (`minecraft:story/iron_tool
 ![image](https://github.com/user-attachments/assets/2988df4a-880e-4bb3-9475-2c2f9d23fd91)
 > [!TIP]
 > You can find a list of Minecraft advancements with their resource
-> locations [here](https://minecraft.wiki/w/Advancement#List_of_advancements).
+> locations [on the Minecraft wiki](https://minecraft.wiki/w/Advancement#List_of_advancements).
 
 ## Creating a custom advancement tab
 
