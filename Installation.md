@@ -1,5 +1,3 @@
-# Installation
-
 Advancium is *not* a Paper plugin, but a Java library that must be included in your plugin jar.
 To avoid conflicts with other plugins, you need to shade (relocate) it properly.
 
