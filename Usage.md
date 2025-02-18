@@ -82,7 +82,7 @@ This example creates a custom advancement with multiple parts that must be compl
 This newly created advancement is then added to the custom tab created in the previous step.
 
 ```java
-public static final CustomAdvancement OBTAIN_HOES = advancement(Steve.key("riches/obtain_hoes"))
+public static final CustomAdvancement OBTAIN_HOES = advancement(new NamespacedKey(PLUGIN, "richges/obtain_hoes"))
         .display(display()
                 .title(Component.text("True farmer"))
                 .description(Component.text("Acquire all hoes in the game"))
