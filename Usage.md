@@ -108,6 +108,7 @@ public static final CustomAdvancement OBTAIN_HOES = advancement(Steve.key("riche
         })
         .rewards(rewards()
                 .experience(100)
+                .addLoot(ItemStack.of(Material.COMPOSTER, 3)) // Give the player 3 composters as a reward
         )
         .buildAndBindTo(RICHES); // Attach to the "Riches" tab's root advancement
 ```
