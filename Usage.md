@@ -56,11 +56,11 @@ public static final CustomAdvancementTab RICHES = tab(PLUGIN)
                             item.addEnchantment(Enchantment.SHARPNESS, 1); // Make the sword glow
                         })
                 )
-                .requirements("enchanted_item")
+                .requirements("obtain_enchanted_item")
                 .on(PlayerInventorySlotChangeEvent.class, (event, advancement) -> {
                     final ItemStack newItem = event.getNewItemStack();
                     if (!newItem.getEnchantments().isEmpty()) {
-                        advancement.progress(event.getPlayer()).awardCriteria("enchanted_item");
+                        advancement.progress(event.getPlayer()).awardCriteria("obtain_enchanted_item");
                     }
                 })
         )
@@ -92,18 +92,18 @@ public static final CustomAdvancement OBTAIN_HOES = advancement(new NamespacedKe
                 .frame(CustomAdvancementDisplay.Frame.CHALLENGE)
         )
         // Multiple criteria create the parts of this task
-        .requirements("wooden_hoe", "stone_hoe", "golden_hoe", "iron_hoe", "diamond_hoe", "netherite_hoe")
+        .requirements("obtain_wooden_hoe", "obtain_stone_hoe", "obtain_golden_hoe", "obtain_iron_hoe", "obtain_diamond_hoe", "obtain_netherite_hoe")
         // Uncommenting the line below would change this progress to "get any hoe" instead
-        // .requirements(Set.of(Set.of("wooden_hoe", "stone_hoe", "golden_hoe", "iron_hoe", "diamond_hoe", "netherite_hoe")))
+        // .requirements(Set.of(Set.of("obtain_wooden_hoe", "obtain_stone_hoe", "obtain_golden_hoe", "obtain_iron_hoe", "obtain_diamond_hoe", "obtain_netherite_hoe")))
         .on(PlayerInventorySlotChangeEvent.class, (event, advancement) -> {
             final AdvancementProgress progress = advancement.progress(event.getPlayer());
             switch (event.getNewItemStack().getType()) {
-                case WOODEN_HOE -> progress.awardCriteria("wooden_hoe");
-                case STONE_HOE -> progress.awardCriteria("stone_hoe");
-                case GOLDEN_HOE -> progress.awardCriteria("golden_hoe");
-                case IRON_HOE -> progress.awardCriteria("iron_hoe");
-                case DIAMOND_HOE -> progress.awardCriteria("diamond_hoe");
-                case NETHERITE_HOE -> progress.awardCriteria("netherite_hoe");
+                case WOODEN_HOE -> progress.awardCriteria("obtain_wooden_hoe");
+                case STONE_HOE -> progress.awardCriteria("obtain_stone_hoe");
+                case GOLDEN_HOE -> progress.awardCriteria("obtain_golden_hoe");
+                case IRON_HOE -> progress.awardCriteria("obtain_iron_hoe");
+                case DIAMOND_HOE -> progress.awardCriteria("obtain_diamond_hoe");
+                case NETHERITE_HOE -> progress.awardCriteria("obtain_netherite_hoe");
             }
         })
         .rewards(rewards()
