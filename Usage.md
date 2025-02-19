@@ -22,7 +22,7 @@ public static final CustomAdvancement OBTAIN_LAPIS = advancement(new NamespacedK
                 .title(Component.text("Diamonds! Oh wait..."))
                 .description(Component.text("Not quite the diamonds you were looking for..."))
         )
-        .criteria(Set.of("obtain_lapis")) // Set the required criteria
+        .requirements("obtain_lapis") // Set the required criteria
         // Add an event handler to award the criteria
         .on(PlayerInventorySlotChangeEvent.class, (event, advancement) -> {
             final ItemStack newItem = event.getNewItemStack();
@@ -56,7 +56,7 @@ public static final CustomAdvancementTab RICHES = tab(PLUGIN)
                             item.addEnchantment(Enchantment.SHARPNESS, 1); // Make the sword glow
                         })
                 )
-                .criteria(Set.of("enchanted_item"))
+                .requirements("enchanted_item")
                 .on(PlayerInventorySlotChangeEvent.class, (event, advancement) -> {
                     final ItemStack newItem = event.getNewItemStack();
                     if (!newItem.getEnchantments().isEmpty()) {
@@ -92,7 +92,7 @@ public static final CustomAdvancement OBTAIN_HOES = advancement(new NamespacedKe
                 .frame(CustomAdvancementDisplay.Frame.CHALLENGE)
         )
         // Multiple criteria create the parts of this task
-        .criteria(Set.of("wooden_hoe", "stone_hoe", "golden_hoe", "iron_hoe", "diamond_hoe", "netherite_hoe"))
+        .requirements("wooden_hoe", "stone_hoe", "golden_hoe", "iron_hoe", "diamond_hoe", "netherite_hoe")
         // Uncommenting the line below would change this progress to "get any hoe" instead
         // .requirements(Set.of(Set.of("wooden_hoe", "stone_hoe", "golden_hoe", "iron_hoe", "diamond_hoe", "netherite_hoe")))
         .on(PlayerInventorySlotChangeEvent.class, (event, advancement) -> {
