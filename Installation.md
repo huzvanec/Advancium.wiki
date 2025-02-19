@@ -25,7 +25,7 @@ plugins {
 ```gradle
 dependencies {
     ...
-    implementation 'cz.jeme:advancium:1.2.0'
+    implementation 'cz.jeme:advancium:1.2.1'
 }
 ```
 
@@ -68,7 +68,7 @@ In your `pom.xml`, add:
     <dependency>
         <groupId>cz.jeme</groupId>
         <artifactId>advancium</artifactId>
-        <version>1.2.0</version>
+        <version>1.2.1</version>
     </dependency>
 </dependencies>
 ```
